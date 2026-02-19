@@ -88,26 +88,26 @@ pip install pytest pytest-asyncio httpx pytest-cov
 ## 2. Создадим тестовую бд
 
 ## 3. Запуск тестов
-pytest tests/test_api.py::test_create_user -v
-pytest tests/test_api.py::test_register_invalid_email -v
-pytest tests/test_api.py::test_register_short_password -v
-pytest tests/test_api.py::test_login -v
-pytest tests/test_api.py::test_login_with_incorrect_password -v
-pytest tests/test_api.py::test_login_with_incorrect_username -v
-pytest tests/test_api.py::test_logout -v
-pytest tests/test_api.py::test_create_post_success -v
-pytest tests/test_api.py::test_get_post -v
-pytest tests/test_api.py::test_create_post_min_length -v
-pytest tests/test_api.py::test_delete_post -v
-pytest tests/test_api.py::test_get_nonexistent_post -v
-pytest tests/test_api.py::test_delete_post_success -v
-pytest tests/test_api.py::test_create_comment -v
-pytest tests/test_api.py::test_create_comment_without_auth -v
-pytest tests/test_api.py::test_create_reply -v
-pytest tests/test_api.py::test_create_reply_to_nonexistent -v
-pytest tests/test_api.py::test_get_comments -v
-pytest tests/test_api.py::test_delete_own_comment -v
-pytest tests/test_api.py::test_get_posts_with_pagination -v
+pytest tests/test_api.py::test_create_user -v,
+pytest tests/test_api.py::test_register_invalid_email -v,
+pytest tests/test_api.py::test_register_short_password -v,
+pytest tests/test_api.py::test_login -v,
+pytest tests/test_api.py::test_login_with_incorrect_password -v,
+pytest tests/test_api.py::test_login_with_incorrect_username -v,
+pytest tests/test_api.py::test_logout -v,
+pytest tests/test_api.py::test_create_post_success -v,
+pytest tests/test_api.py::test_get_post -v,
+pytest tests/test_api.py::test_create_post_min_length -v,
+pytest tests/test_api.py::test_delete_post -v,
+pytest tests/test_api.py::test_get_nonexistent_post -v,
+pytest tests/test_api.py::test_delete_post_success -v,
+pytest tests/test_api.py::test_create_comment -v,
+pytest tests/test_api.py::test_create_comment_without_auth -v,
+pytest tests/test_api.py::test_create_reply -v,
+pytest tests/test_api.py::test_create_reply_to_nonexistent -v,
+pytest tests/test_api.py::test_get_comments -v,
+pytest tests/test_api.py::test_delete_own_comment -v,
+pytest tests/test_api.py::test_get_posts_with_pagination -v,
 
 
 # Тестирование в POSTMAN
