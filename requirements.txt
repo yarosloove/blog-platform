@@ -1,0 +1,11 @@
+fastapi~=0.129.0
+uvicorn
+SQLAlchemy~=2.0.46
+dotenv~=0.9.9
+python-dotenv~=1.2.1
+alembic~=1.18.4
+uuid~=1.30
+pydantic~=2.12.5
+bcrypt~=5.0.0
+pytest~=9.0.2
+httpx~=0.28.1
